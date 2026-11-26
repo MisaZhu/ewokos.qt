@@ -15,7 +15,7 @@
 include ../../qt.mk
 
 APP = qterminal
-BIN = $(SDK_DIR)/rootfs/apps/$(APP)/$(APP)
+BIN = $(SDK_DIR)/rootfs/apps/qt/$(APP)/$(APP)
 
 SRC = src
 TW  = qtermwidget

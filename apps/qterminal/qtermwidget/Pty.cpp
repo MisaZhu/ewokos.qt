@@ -280,7 +280,7 @@ void Pty::sendData(const char* buffer, int length)
              * a dead shell must not hang the GUI thread. */
             if (++spins > 500)
                 break;
-            proc_usleep(1000);
+            ::usleep(1000);
             continue;
         }
         break;
@@ -390,7 +390,7 @@ bool Pty::waitForFinished(int msecs)
         }
         if (msecs >= 0 && waited >= msecs)
             return false;
-        proc_usleep(10000);
+        ::usleep(10000);
         waited += 10;
     }
     return true;
