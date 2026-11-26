@@ -25,9 +25,9 @@ GEN = gen/$(ARCH)
 # the link rule copies res/ to the rootfs dir these point at.
 QTERM_DEFS = \
 	-DQTERMINAL_VERSION='"1.4.0"' \
-	-DKB_LAYOUT_DIR='"/apps/qterminal/res/kb-layouts"' \
-	-DCOLORSCHEMES_DIR='"/apps/qterminal/res/color-schemes"' \
-	-DTRANSLATIONS_DIR='"/apps/qterminal/res/translations"'
+	-DKB_LAYOUT_DIR='"/apps/qt/qterminal/res/kb-layouts"' \
+	-DCOLORSCHEMES_DIR='"/apps/qt/qterminal/res/color-schemes"' \
+	-DTRANSLATIONS_DIR='"/apps/qt/qterminal/res/translations"'
 
 CXXFLAGS += $(QTERM_DEFS) \
 	-I$(SRC) \
